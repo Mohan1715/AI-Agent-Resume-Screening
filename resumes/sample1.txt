@@ -1,0 +1,36 @@
+Alex Mercer
+Email: alex.mercer@email.com | Phone: +1 (555) 234-5678 | GitHub: github.com/alexmercer
+Location: San Francisco, CA
+
+SUMMARY
+Senior AI Research Associate & Machine Learning Engineer with 6 years of experience specializing in NLP, transformer models, semantic search, and enterprise production systems. Proven track record of architecting RAG pipelines and vector database integrations using Python, PyTorch, and SentenceTransformers.
+
+EDUCATION
+Master of Science in Computer Science (Artificial Intelligence Specialization)
+Stanford University | 2017 - 2019
+
+Bachelor of Science in Computer Science
+UC Berkeley | 2013 - 2017
+
+WORK EXPERIENCE
+Senior Machine Learning Engineer | NeuralTech Solutions
+2021 - Present (3 years 6 months)
+- Developed and fine-tuned SentenceTransformer models (all-MiniLM-L6-v2, RoBERTa) for intelligent document parsing and semantic similarity search, achieving 94% accuracy.
+- Architected enterprise vector search system using ChromaDB and Pinecone, serving 500k+ daily queries with sub-50ms latency.
+- Implemented automated NLP information extraction pipelines using SpaCy, PyTorch, Scikit-learn, Pandas, and Python.
+- Deployed microservices using Docker, Kubernetes, AWS EKS, and FastAPI backends with Streamlit management dashboards.
+
+AI Research Engineer | Datamind Labs
+2019 - 2021 (2 years)
+- Trained BERT transformer models for multi-class document classification and entity extraction.
+- Built end-to-end ML data pipelines with NumPy, Pandas, Scikit-learn, SQL, and SQLite database storage.
+- Authored 2 research papers on contextual word embeddings published at EMNLP workshops.
+
+TECHNICAL SKILLS
+- Programming: Python, PyTorch, TensorFlow, Scikit-learn, SQL, NumPy, Pandas
+- NLP & AI: SentenceTransformers, Transformers, HuggingFace, SpaCy, NLTK, RAG, Cosine Similarity, Embeddings, LLMs, Vector Databases
+- MLOps & Cloud: Docker, Kubernetes, AWS, FastAPI, Streamlit, Git, SQLite, PostgreSQL, REST API
+
+PROJECTS
+- Intelligent Document Processing Engine: End-to-end RAG system built with Python, SentenceTransformers, Faiss, and Streamlit.
+- Neural Resume Screener: Automated candidate ranking platform utilizing cosine similarity and custom skill taxonomy extractors.

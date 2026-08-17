@@ -1,0 +1,24 @@
+David Chen
+Email: david.chen@email.com | Phone: +1 (555) 456-7890
+
+SUMMARY
+Motivated Junior Web Developer with 1 year of experience in frontend web development using React, HTML5, CSS3, and JavaScript. Interested in learning basic Machine Learning and Python scripting.
+
+EDUCATION
+Associate Degree in Information Technology
+Seattle Central College | 2021 - 2023
+
+WORK EXPERIENCE
+Junior Frontend Developer | WebCraft Solutions
+2023 - Present (1 year)
+- Built responsive UI components using React, HTML, CSS, and Tailwind CSS.
+- Collaborated with design team to convert Figma mockups into functional web pages.
+- Wrote lightweight Python scripts for web scraping and data entry.
+
+TECHNICAL SKILLS
+- Frontend: React, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap
+- General: Python, Git, VS Code, JSON, REST API
+
+PROJECTS
+- Personal Portfolio Site: Built with React and CSS animations.
+- Task Management App: Simple web application with React and LocalStorage.

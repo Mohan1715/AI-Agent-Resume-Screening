@@ -1,0 +1,28 @@
+Job Title: Senior AI & Machine Learning Engineer (NLP Focus)
+Department: AI Research & Engineering
+Location: Remote / Hybrid
+Experience Level: 4+ Years
+
+Role Overview:
+We are seeking an experienced Senior AI & Machine Learning Engineer specializing in Natural Language Processing (NLP) and Large Language Models (LLMs). The candidate will design, build, and deploy production-grade intelligent agentic systems, document understanding pipelines, and scalable NLP solutions.
+
+Key Responsibilities:
+- Design and develop scalable NLP models, fine-tune transformer models (BERT, RoBERTa, LLaMA, SentenceTransformers), and build RAG pipelines.
+- Build clean, production-ready backend code using Python, PyTorch, Scikit-learn, and FastAPI / Streamlit.
+- Implement vector search databases (Faiss, Pinecone, ChromaDB) for semantic search and document retrieval.
+- Extract structured insight from unstructured documents using spacy, NLTK, regular expressions, and parsing tools.
+- Deploy models using Docker, Kubernetes, AWS, and modern CI/CD pipelines.
+- Collaborate with product managers and frontend developers to create intuitive user interfaces.
+
+Required Qualifications & Skills:
+- Education: Bachelor's or Master's degree in Computer Science, Data Science, Artificial Intelligence, or related quantitative field.
+- Experience: 4+ years of hands-on experience in Machine Learning, NLP, and Deep Learning in software engineering environments.
+- Core Technical Skills: Python, PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, SQL.
+- NLP & LLM Stack: SentenceTransformers, Transformers, HuggingFace, SpaCy, NLTK, RAG, Cosine Similarity, Embeddings, Vector Databases.
+- Software & Cloud: Docker, Kubernetes, AWS, Git, REST API, FastAPI, Streamlit, SQLite, PostgreSQL.
+- Soft Skills: Problem solving, analytical thinking, technical documentation, collaboration.
+
+Preferred Bonus Qualifications:
+- Ph.D. in AI, Machine Learning, or Natural Language Processing.
+- Publications in top AI conferences (ACL, EMNLP, NeurIPS, CVPR).
+- Hands-on experience with MLOps pipelines (MLflow, Kubeflow) and microservices architecture.

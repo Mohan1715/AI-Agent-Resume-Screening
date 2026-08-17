@@ -1,0 +1,26 @@
+Sarah Jenkins
+Email: sarah.jenkins@email.com | Phone: +1 (555) 987-6543 | LinkedIn: linkedin.com/in/sarahjenkins
+
+SUMMARY
+Software Engineer and Data Analyst with 3 years of software development experience building Python backends, data analytical dashboards, and relational databases. Strong foundation in classical Machine Learning and Scikit-learn.
+
+EDUCATION
+Bachelor of Science in Data Science
+University of Washington | 2017 - 2021
+
+WORK EXPERIENCE
+Software Engineer | CloudScale Systems
+2021 - Present (3 years)
+- Developed backend REST APIs using Python, Flask, and PostgreSQL.
+- Built data processing pipelines with Pandas, NumPy, and SQL to clean structured datasets.
+- Implemented baseline machine learning models using Scikit-learn and Matplotlib for customer churn prediction.
+- Managed version control using Git and containerized applications using Docker.
+
+TECHNICAL SKILLS
+- Programming: Python, SQL, Java, HTML/CSS, JavaScript
+- Data Science & ML: Pandas, NumPy, Scikit-learn, Matplotlib, Plotly, Statistics
+- Database & Tools: PostgreSQL, SQLite, Docker, Git, REST API, Linux
+
+PROJECTS
+- Customer Analytics Dashboard: Interactive Streamlit web portal analyzing user metrics with Pandas and Plotly.
+- E-Commerce Sales Forecasting: Time-series predictive model developed using Python and Scikit-learn.

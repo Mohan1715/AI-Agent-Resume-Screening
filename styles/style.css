@@ -1,0 +1,99 @@
+/* Modern Dark Mode Enterprise HR Theme for Streamlit */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: #f8fafc;
+}
+
+/* Main Container Background */
+.stApp {
+    background-color: #0f172a;
+}
+
+/* Sidebar Dark Styling */
+section[data-testid="stSidebar"] {
+    background-color: #1e293b !important;
+    border-right: 1px solid #334155;
+}
+
+/* Metric Cards */
+div[data-testid="metric-container"] {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+div[data-testid="metric-container"]:hover {
+    transform: translateY(-2px);
+    border-color: #06b6d4;
+}
+
+/* Buttons */
+.stButton > button {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button[kind="primary"] {
+    background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+    border: none;
+    color: #ffffff;
+    box-shadow: 0 4px 14px 0 rgba(6, 182, 212, 0.39);
+}
+
+.stButton > button[kind="primary"]:hover {
+    background: linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+    transform: scale(1.02);
+}
+
+/* Custom Badges */
+.badge-top {
+    background-color: rgba(16, 185, 129, 0.2);
+    color: #10b981;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    border: 1px solid #10b981;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.badge-strong {
+    background-color: rgba(6, 182, 212, 0.2);
+    color: #06b6d4;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    border: 1px solid #06b6d4;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    background-color: #1e293b !important;
+    border-radius: 8px;
+    color: #f8fafc !important;
+    font-weight: 600;
+}
+
+/* Dataframe Headers */
+.stDataFrame {
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Progress Bars */
+.stProgress > div > div > div > div {
+    background-color: #06b6d4;
+}
+
+/* Alert Boxes */
+.stAlert {
+    border-radius: 10px;
+}
